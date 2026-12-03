@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 24" width="840" height="24" role="img" aria-label=""><title></title><style>
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .5s steps(4,jump-none) both}
+@keyframes pop{0%{opacity:0;transform:scale(.3) rotate(-8deg)}25%{opacity:1;transform:scale(1.15) rotate(4deg)}50%{transform:scale(.94) rotate(-2deg)}75%{transform:scale(1.03) rotate(1deg)}100%{opacity:1;transform:none}}
+.draw{stroke-dasharray:1 1;animation:draw .8s steps(8,jump-none) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.blink{animation:blink 1s steps(1,end) infinite}
+@keyframes blink{50%{opacity:0}}
+.show{animation:show .01s linear both}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.boil{transform-box:fill-box;transform-origin:center;animation:boil .5s steps(1,end) infinite}
+@keyframes boil{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(.6px,-.5px) rotate(.35deg)}50%{transform:translate(-.4px,.5px) rotate(-.25deg)}75%{transform:translate(.3px,.4px) rotate(.15deg)}}
+
+.hop{animation:hop 6s steps(30,end) infinite}
+@keyframes hop{from{transform:translateX(-10px)}to{transform:translateX(850px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><line x1="0" y1="12" x2="840" y2="12" stroke="#3d444d" stroke-width="1"/><g class="hop"><path d="M0 4l2.4 5.6 5.6 2.4-5.6 2.4-2.4 5.6-2.4-5.6-5.6-2.4 5.6-2.4z" fill="#f5c842"/></g></svg>
